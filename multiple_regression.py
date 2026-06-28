@@ -332,4 +332,3 @@ for _, row in coef_df.head(3).iterrows():
     arah = '▲ positif' if row['Koefisien'] > 0 else '▼ negatif'
     print(f"    • {row['Feature']:20s}: {row['Koefisien']:+.4f}  ({arah})")
 print("\n✅ Semua visualisasi berhasil disimpan!")
-EOF
