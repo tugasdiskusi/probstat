@@ -164,7 +164,7 @@ ax_coef.legend(handles=legend_elems, loc='lower right',
                labelcolor=WHITE, fontsize=9)
 
 plt.tight_layout()
-plt.savefig('/mnt/user-data/outputs/1_heatmap_korelasi.png',
+plt.savefig('1_heatmap_korelasi.png',
             dpi=150, bbox_inches='tight', facecolor=DARK_BG)
 print("\n✅ Gambar 1 disimpan: 1_heatmap_korelasi.png")
 
@@ -223,7 +223,7 @@ ax_pva.legend(facecolor=CARD_BG, edgecolor='#30363d',
               labelcolor=WHITE, fontsize=9)
 
 plt.tight_layout()
-plt.savefig('/mnt/user-data/outputs/2_scatter_plots.png',
+plt.savefig('2_scatter_plots.png',
             dpi=150, bbox_inches='tight', facecolor=DARK_BG)
 print("✅ Gambar 2 disimpan: 2_scatter_plots.png")
 
@@ -311,7 +311,7 @@ for k, (title, val, desc, col) in enumerate(metrics):
                 ha='center', va='center', fontsize=8, color=MUTED,
                 multialignment='center', clip_on=False)
 
-plt.savefig('/mnt/user-data/outputs/3_evaluasi_model.png',
+plt.savefig('3_evaluasi_model.png',
             dpi=150, bbox_inches='tight', facecolor=DARK_BG)
 print("✅ Gambar 3 disimpan: 3_evaluasi_model.png")
 
