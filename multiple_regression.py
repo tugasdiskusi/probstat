@@ -46,7 +46,7 @@ plt.rcParams.update({
 # ══════════════════════════════════════════════════════════════
 #  1. LOAD DATA
 # ══════════════════════════════════════════════════════════════
-df = pd.read_csv('/home/claude/football_regression_data.csv')
+df = pd.read_csv('football_regression_data.csv')
 
 features = ['possession', 'shots', 'shots_on_target', 'assists', 'fouls']
 target   = 'goals'
